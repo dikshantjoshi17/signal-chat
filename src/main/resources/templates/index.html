@@ -1,0 +1,8 @@
+<!doctype html><html lang="en" xmlns:th="http://www.thymeleaf.org"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal · Common room</title>
+<link rel="stylesheet" th:href="@{/style.css}">
+<main><header><strong>Signal</strong><small id="status">Offline</small></header>
+<h1>Common room</h1><p id="people">Choose a display name to join.</p>
+<section id="feed" aria-live="polite"></section>
+<form id="join"><input id="person" placeholder="Display name" aria-label="Display name" pattern="[A-Za-z0-9_ \-]{2,24}" required minlength="2" maxlength="24"><button>Join chat</button></form>
+<form hidden id="compose"><input aria-label="Message" placeholder="Write a message…" id="message" required maxlength="1500"><button>Send</button></form></main>
+<script src="/webjars/stomp-websocket/2.3.4/stomp.min.js"></script><script src="/chat.js"></script></html>
